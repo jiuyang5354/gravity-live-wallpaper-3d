@@ -1,0 +1,16 @@
+# Gradle / Android Studio build outputs
+.gradle/
+local.properties
+build/
+app/build/
+.idea/
+*.iml
+*.hprof
+captures/
+
+# Python / OS metadata
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+scripts/preview_*.png
