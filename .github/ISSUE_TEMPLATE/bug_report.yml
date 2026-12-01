@@ -1,0 +1,75 @@
+name: 🐛 Bug 报告
+description: 报告动态壁纸应用在使用中遇到的问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填写以下信息，帮助我们更快定位问题。
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述你遇到的问题
+      placeholder: 例如：切换到"06 透明主板"主题后壁纸渲染黑屏
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请列出重现该问题的具体步骤
+      placeholder: |
+        1. 打开应用，选择引擎 A
+        2. 切换主题为 ...
+        3. 设置为主屏壁纸
+        4. 出现异常
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 设备型号
+      description: 例如：Pixel 7, Samsung Galaxy S23
+      placeholder: 设备型号
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: Android 系统版本
+      description: 例如：Android 14
+      placeholder: Android 版本号
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: 应用版本 / 构建来源
+      description: 例如：CI 构建的 debug APK，或具体版本号
+      placeholder: 版本号或构建来源
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 截图
+      description: 如有 logcat 日志或截图，请粘贴或拖拽到此处
+      placeholder: 粘贴日志或拖拽图片
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 你期望发生什么
+    validations:
+      required: false
